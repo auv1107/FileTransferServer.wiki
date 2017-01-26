@@ -1,4 +1,3 @@
-# Node.js Getting started
 在 LeanCloud 云引擎上使用 Express 的 Node.js 实例项目。
 
 ## 一键部署
